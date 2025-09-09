@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support CPR Training Startup</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #ffe0e0, #f8f9fa);
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      color: #333;
+    }
+
+    header {
+      background: #d32f2f;
+      color: white;
+      padding: 40px 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0 0 10px 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 1.2rem;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: -30px auto 40px auto;
+      background: white;
+      padding: 40px 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+
+    .hero {
+      max-width: 60%; /* smaller size */
+      border-radius: 15px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #d32f2f;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .goal {
+      background: #ffe0e0;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 25px 0;
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    .progress {
+      background: #e0e0e0;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 30px;
+      margin: 20px 0;
+    }
+
+    .progress-bar {
+      background: #388e3c;
+      height: 100%;
+      width: 0%;
+      text-align: center;
+      color: white;
+      line-height: 30px;
+      font-weight: bold;
+      transition: width 0.5s;
+    }
+
+    .update-box {
+      margin: 20px 0;
+    }
+
+    .update-box input {
+      padding: 12px;
+      width: 180px;
+      font-size: 16px;
+      text-align: center;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    .update-box button {
+      padding: 12px 25px;
+      font-size: 16px;
+      background: #d32f2f;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      margin-left: 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .update-box button:hover {
+      background: #b71c1c;
+      transform: translateY(-2px);
+    }
+
+    ul {
+      text-align: left;
+      display: inline-block;
+      margin-top: 20px;
+      font-size: 1.1rem;
+    }
+
+    .qr-section {
+      margin-top: 30px;
+    }
+
+    .qr-item {
+      display: inline-block;
+      margin: 15px;
+      text-align: center;
+    }
+
+    .qr-item img {
+      width: 150px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 15px;
+      color: #555;
+      padding: 20px;
+      background: #f1f1f1;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      .update-box input { width: 120px; }
+      .hero { max-width: 90%; }
+      .qr-item img { width: 120px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Help Launch CPR Training in Our Community</h1>
+    <p>Every heartbeat matters ❤️</p>
+  </header>
+
+  <div class="container">
+    <!-- Hero image -->
+    <img src="myphoto.jpg" alt="CPR Instructor" class="hero">
+
+    <h2>My Story</h2>
+    <p>Hi, I’m <strong>Tyneshia White</strong>, a newly certified CPR Instructor and a Registered Nurse. Before that, I proudly served as a Navy Corpsman. During my years in healthcare, I’ve witnessed firsthand how crucial immediate CPR can be in saving lives. Every second counts, and I know that having more people in our community trained in CPR can make the difference between life and death.</p>
+
+    <p>Now, I am dedicating myself to teaching lifesaving CPR skills to families, schools, and local businesses. I want everyone in our community to feel empowered and ready to act in an emergency. With your support, I can purchase the manikins, AED trainers, and supplies needed to start offering hands-on training immediately. Every dollar donated helps me bring this lifesaving knowledge to more people, increasing the chance that someone nearby can step in and save a life when it matters most.</p>
+
+    <p>CPR is more than a skill—it’s hope, it’s empowerment, and it’s the gift of life. Your contribution isn’t just a donation; it’s a life-saving investment in our community. Please join me in building a safer, stronger, and more prepared neighborhood—because every heartbeat matters.</p>
+
+    <div class="goal">
+      Goal: $3,000 — The sooner we reach it, the faster I can start training!
+    </div>
+
+    <div class="progress">
+      <div class="progress-bar" id="progress-bar">0%</div>
+    </div>
+
+    <div class="update-box">
+      <input type="number" id="raised-input" placeholder="Enter amount raised" value="500">
+      <button onclick="updateProgress()">Update Progress</button>
+    </div>
+
+    <!-- QR Codes for All Donations -->
+    <div class="qr-section">
+      <div class="qr-item">
+        <img src="paypal-qr.png" alt="PayPal QR Code">
+        <p>PayPal</p>
+      </div>
+      <div class="qr-item">
+        <img src="cashapp-qr.png" alt="Cash App QR Code">
+        <p>Cash App</p>
+      </div>
+      <div class="qr-item">
+        <img src="venmo-qr.png" alt="Venmo QR Code">
+        <p>Venmo</p>
+      </div>
+      <div class="qr-item">
+        <img src="zelle-qr.png" alt="Zelle QR Code">
+        <p>Zelle</p>
+      </div>
+    </div>
+
+    <h3>Why Support?</h3>
+    <ul>
+      <li>Every $50 raised = one more person trained in CPR</li>
+      <li>Training could save a life in your workplace, school, or family</li>
+      <li>Your support helps build a safer, stronger community</li>
+    </ul>
+  </div>
+
+  <footer>
+    <p>Thank you for supporting local CPR training. Together, we save lives. 💓</p>
+  </footer>
+
+  <script>
+    const goal = 3000;
+
+    function updateProgress() {
+      const raised = document.getElementById('raised-input').value;
+      const progress = Math.min((raised / goal) * 100, 100);
+      const progressBar = document.getElementById('progress-bar');
+      progressBar.style.width = progress + '%';
+      progressBar.textContent = '$' + raised + ' / $' + goal;
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('raised-input').value = 500;
+      updateProgress();
+    });
+  </script>
+</body>
+</html>
